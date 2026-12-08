@@ -1,0 +1,29 @@
+PLATFORM: Linkedin
+POST TIME: Fri 18 Dec 2026, 2:30 PM IST
+FORMAT: Document carousel (6 pages, PDF)
+
+--- CAPTION (copy from here) ---
+Everyone is talking about AI. Fewer teams know where to start.
+
+In operations-heavy businesses, and in manufacturing especially, AI automation tends to pay off first in four places:
+
+📄 Document processing
+Invoices, purchase orders and delivery notes turned into structured data, with exceptions routed to people.
+
+📥 Inbox triage
+Customer and supplier emails classified, routed and drafted for faster replies.
+
+📊 Operational reporting
+Daily summaries generated from production, dispatch and sales data.
+
+🔎 Knowledge access
+Teams asking plain-language questions of manuals and SOPs, with the source linked.
+
+Our advice: start with one well-defined workflow, prove the value, then scale.
+
+Vgenerix builds AI and automation solutions that integrate with the systems you already use. Want to find your best first use case? Book a free consultation call: https://www.vgenerix.com/
+
+#AIAutomation #Manufacturing #OperationsExcellence #DigitalTransformation #GenerativeAI
+
+--- ALT TEXT ---
+Document carousel: Where AI automation pays off first. 1 Document processing, 2 Inbox triage, 3 Operational reporting, 4 Knowledge access, each shown as a simple workflow diagram. Final page: Start with one workflow, book a free consultation call.
